@@ -28,28 +28,28 @@
    inkscape:pageopacity="0"
    inkscape:pagecheckerboard="0"
    inkscape:deskcolor="#505050"
-   inkscape:zoom="4.6995708"
-   inkscape:cx="116.5"
-   inkscape:cy="116.5"
+   inkscape:zoom="2.3497854"
+   inkscape:cx="19.789041"
+   inkscape:cy="189.59178"
    inkscape:window-width="2560"
    inkscape:window-height="1368"
    inkscape:window-x="0"
    inkscape:window-y="0"
    inkscape:window-maximized="1"
-   inkscape:current-layer="SVGRepo_bgCarrier" />
+   inkscape:current-layer="Layer_1" />
 
 <g
    id="SVGRepo_bgCarrier"
    stroke-width="0"
-   transform="translate(0,0), scale(1)">
+   transform="matrix(0.93153802,0,0,0.93211946,9.0058142,10.478257)">
 
 <path
-   transform="translate(-94.72, -94.72), scale(27.84)"
+   transform="matrix(27.84,0,0,27.84,-94.72,-94.72)"
    fill="#cdab8f"
-   d="M9.166.33a2.25 2.25 0 00-2.332 0l-5.25 3.182A2.25 2.25 0 00.5 5.436v5.128a2.25 2.25 0 001.084 1.924l5.25 3.182a2.25 2.25 0 002.332 0l5.25-3.182a2.25 2.25 0 001.084-1.924V5.436a2.25 2.25 0 00-1.084-1.924L9.166.33z"
+   d="m 9.166,0.33 a 2.25,2.25 0 0 0 -2.332,0 L 1.584,3.512 A 2.25,2.25 0 0 0 0.5,5.436 v 5.128 a 2.25,2.25 0 0 0 1.084,1.924 l 5.25,3.182 a 2.25,2.25 0 0 0 2.332,0 l 5.25,-3.182 A 2.25,2.25 0 0 0 15.5,10.564 V 5.436 A 2.25,2.25 0 0 0 14.416,3.512 Z"
    strokewidth="0"
    id="path1"
-   style="stroke:#000000;stroke-opacity:1;stroke-width:0.79656641;stroke-dasharray:none" />
+   style="stroke:#000000;stroke-width:0.796567;stroke-dasharray:none;stroke-opacity:1" />
 
 </g>
 
